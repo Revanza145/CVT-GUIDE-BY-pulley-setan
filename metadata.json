@@ -1,0 +1,6 @@
+{
+  "name": "CVT GUIDE bypulleysetan",
+  "description": "Website promosi dan edukasi mengenai sistem transmisi otomatis CVT motor matic, panduan perawatan, rekomendasi penggantian, dan setup komponen kirian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
